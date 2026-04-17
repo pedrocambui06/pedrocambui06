@@ -9,7 +9,7 @@ Ao longo da graduação, venho desenvolvendo conhecimentos em **desenvolvimento 
 Busco sempre evoluir pessoal e tecnicamente, aprendendo novas tecnologias e adquirindo experiências práticas por meio de projetos acadêmicos e pessoais.
 
 ## Linguagens e Ferramentas
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,py,git)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,py,c,cpp,git)](https://skillicons.dev)
 
 ## Idiomas
 
