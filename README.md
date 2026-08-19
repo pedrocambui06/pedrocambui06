@@ -1,17 +1,16 @@
 ## 👨‍💻 Pedro Cambui Martins
 
-```Estudante de Ciência da Computação - Universidade Estadual do Oeste do Paraná | Unioeste```
+```Computer Science Student - State University of Western Paraná```
 
-Cursando **Ciência da Computação**, atualmente no **4º período**, na **Universidade Estadual do Oeste do Paraná (Unioeste)**. Apaixonado por tecnologia e desenvolvimento, conheci o mundo da programação aos 15 anos de idade,
-despertando em mim um enorme interesse pela área.
+Currently studying **Computer Science**, in my **4th semester**, at **State University of Western Paraná**. Passionate about technology and development, I discovered the world of programming at 15 years old, sparking a huge interest in the field.
 
-Ao longo da graduação, venho desenvolvendo conhecimentos em **desenvolvimento web**, além de aprimorar habilidades em **lógica de programação, boas práticas de desenvolvimento e comunicação.**
-Busco sempre evoluir pessoal e tecnicamente, aprendendo novas tecnologias e adquirindo experiências práticas por meio de projetos acadêmicos e pessoais.
+Throughout my degree, I have been developing knowledge in **web development**, while also improving skills in **programming logic, best development practices, and communication.**
+I always seek to grow both personally and technically, learning new technologies and gaining practical experience through academic and personal projects.
 
-## Linguagens e Ferramentas
+## Languages and Tools
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,py,c,cpp,git)](https://skillicons.dev)
 
-## Idiomas
+## Languages
 
-![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/br.png "Brazil") Português Nativo</br>
-![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States") Inglês Avançado
+![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/br.png "Brazil") Portuguese (Native)</br>
+![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States") English (Fluent)
