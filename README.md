@@ -1,8 +1,8 @@
 ## 👨‍💻 Pedro Cambui Martins
 
-```Computer Science Student - State University of Western Paraná```
+```Computer Science Undegraduate - Western Paraná State University```
 
-Currently studying **Computer Science**, in my **4th semester**, at **State University of Western Paraná**. Passionate about technology and development, I discovered the world of programming at 15 years old, sparking a huge interest in the field.
+Currently studying **Computer Science**, in my **4th semester**, at **Western Paraná State University**. Passionate about technology and development, I discovered the world of programming at 15 years old, sparking a huge interest in the field.
 
 Throughout my degree, I have been developing knowledge in **web development**, while also improving skills in **programming logic, best development practices, and communication.**
 I always seek to grow both personally and technically, learning new technologies and gaining practical experience through academic and personal projects.
