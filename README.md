@@ -8,7 +8,7 @@ Throughout my degree, I have been developing knowledge in **web development**, w
 I always seek to grow both personally and technically, learning new technologies and gaining practical experience through academic and personal projects.
 
 ## Languages and Tools
-[![My Skills](https://skillicons.dev/icons?i=js,nodejs,react,py,c,cpp,java,r,mysql,mongodb,postgres,git,vercel,gcp)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,nodejs,react,py,c,cpp,java,r,mysql,mongodb,git,vercel,gcp)](https://skillicons.dev)
 
 ## Languages
 
