@@ -1,16 +1,16 @@
 ## 👨‍💻 Pedro Cambui Martins
 
-```Computer Science Undegraduate - Western Paraná State University```
+```Graduando em Ciência da Computação - Universidade Estadual do Oeste do Paraná```
 
-Currently studying **Computer Science**, in my **4th semester**, at **Western Paraná State University**. Passionate about technology and development, I discovered the world of programming at 15 years old, sparking a huge interest in the field.
+Atualmente cursando **Ciência da Computação**, no **5º semestre**, na **Universidade Estadual do Oeste do Paraná (UNIOESTE)**. Apaixonado por tecnologia e desenvolvimento, descobri o mundo da programação aos 15 anos, o que despertou em mim um grande interesse pela área.
 
-Throughout my degree, I have been developing knowledge in **web development**, while also improving skills in **programming logic, best development practices, and communication.**
-I always seek to grow both personally and technically, learning new technologies and gaining practical experience through academic and personal projects.
+Ao longo da graduação, venho desenvolvendo conhecimentos em **desenvolvimento web**, além de aprimorar habilidades em **lógica de programação, boas práticas de desenvolvimento e comunicação.**
+Busco sempre evoluir tanto pessoal quanto tecnicamente, aprendendo novas tecnologias e ganhando experiência prática por meio de projetos acadêmicos e pessoais.
 
-## Languages and Tools
-[![My Skills](https://skillicons.dev/icons?i=js,nodejs,react,py,c,cpp,java,r,mysql,mongodb,git,vercel,gcp)](https://skillicons.dev)
+## Linguagens e Ferramentas
+[![Minhas Habilidades](https://skillicons.dev/icons?i=js,nodejs,py,c,cpp,java,mysql,postgres,git,vercel,gcp)](https://skillicons.dev)
 
-## Languages
+## Idiomas
 
-![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/br.png "Brazil") Portuguese (Native)</br>
-![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "United States") English (Fluent)
+![Brasil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/br.png "Brasil") Português (Nativo)</br>
+![Estados Unidos](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/16/country-4x3/us.png "Estados Unidos") Inglês (B2)
